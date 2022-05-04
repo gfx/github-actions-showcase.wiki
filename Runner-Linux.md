@@ -22,7 +22,7 @@ Filesystem      Size  Used Avail Use% Mounted on
 ## ```uname -a```
 
 ```
-Linux fv-az241-995 5.13.0-1022-azure #26~20.04.1-Ubuntu SMP Thu Apr 7 19:42:45 UTC 2022 x86_64 x86_64 x86_64 GNU/Linux
+Linux fv-az133-656 5.13.0-1022-azure #26~20.04.1-Ubuntu SMP Thu Apr 7 19:42:45 UTC 2022 x86_64 x86_64 x86_64 GNU/Linux
 ```
 
 ## ```sysctl -a```
@@ -98,7 +98,7 @@ fs.binfmt_misc.cli = flags:
 fs.binfmt_misc.cli = offset 0
 fs.binfmt_misc.cli = magic 4d5a
 fs.binfmt_misc.status = enabled
-fs.dentry-state = 240290	222539	45	0	2817	0
+fs.dentry-state = 240544	222786	45	0	2833	0
 fs.dir-notify-enable = 1
 fs.epoll.max_user_watches = 1581835
 fs.fanotify.max_queued_events = 16384
@@ -106,8 +106,8 @@ fs.fanotify.max_user_groups = 128
 fs.fanotify.max_user_marks = 61453
 fs.file-max = 9223372036854775807
 fs.file-nr = 2208	0	9223372036854775807
-fs.inode-nr = 237490	954
-fs.inode-state = 237490	954	0	0	0	0	0
+fs.inode-nr = 237723	902
+fs.inode-state = 237723	902	0	0	0	0	0
 fs.inotify.max_queued_events = 16384
 fs.inotify.max_user_instances = 128
 fs.inotify.max_user_watches = 57564
@@ -160,7 +160,7 @@ kernel.ftrace_dump_on_oops = 0
 kernel.ftrace_enabled = 1
 kernel.hardlockup_all_cpu_backtrace = 0
 kernel.hardlockup_panic = 0
-kernel.hostname = fv-az241-995
+kernel.hostname = fv-az133-656
 kernel.hotplug = 
 kernel.hung_task_all_cpu_backtrace = 0
 kernel.hung_task_check_count = 4194304
@@ -188,7 +188,7 @@ kernel.msgmnb = 16384
 kernel.msgmni = 32000
 kernel.ngroups_max = 65536
 kernel.nmi_watchdog = 0
-kernel.ns_last_pid = 1677
+kernel.ns_last_pid = 1684
 kernel.numa_balancing = 0
 kernel.oops_all_cpu_backtrace = 0
 kernel.osrelease = 5.13.0-1022-azure
@@ -219,11 +219,11 @@ kernel.printk_ratelimit_burst = 10
 kernel.pty.max = 4096
 kernel.pty.nr = 0
 kernel.pty.reserve = 1024
-kernel.random.boot_id = 4d59254c-5a31-4d94-98e4-368f00d150f4
-kernel.random.entropy_avail = 2861
+kernel.random.boot_id = d79fb6f0-8cba-4a2c-a586-5dc4a49d6995
+kernel.random.entropy_avail = 2897
 kernel.random.poolsize = 4096
 kernel.random.urandom_min_reseed_secs = 60
-kernel.random.uuid = 9a23ffba-4e11-4477-91bf-2bf37fca3617
+kernel.random.uuid = f87a85b8-eae0-41a9-9498-8f6bf9368b79
 kernel.random.write_wakeup_threshold = 1024
 kernel.randomize_va_space = 2
 kernel.real-root-dev = 0
@@ -1038,7 +1038,7 @@ net.mptcp.enabled = 1
 net.netfilter.nf_conntrack_acct = 0
 net.netfilter.nf_conntrack_buckets = 65536
 net.netfilter.nf_conntrack_checksum = 1
-net.netfilter.nf_conntrack_count = 170
+net.netfilter.nf_conntrack_count = 199
 net.netfilter.nf_conntrack_dccp_loose = 1
 net.netfilter.nf_conntrack_dccp_timeout_closereq = 64
 net.netfilter.nf_conntrack_dccp_timeout_closing = 64
