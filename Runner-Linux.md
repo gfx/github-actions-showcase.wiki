@@ -16,13 +16,13 @@ runner
 
 ```
 Filesystem      Size  Used Avail Use% Mounted on
-/dev/root        84G   53G   31G  64% /
+/dev/root        84G   53G   31G  63% /
 ```
 
 ## ```uname -a```
 
 ```
-Linux fv-az133-230 5.13.0-1022-azure #26~20.04.1-Ubuntu SMP Thu Apr 7 19:42:45 UTC 2022 x86_64 x86_64 x86_64 GNU/Linux
+Linux fv-az133-563 5.13.0-1022-azure #26~20.04.1-Ubuntu SMP Thu Apr 7 19:42:45 UTC 2022 x86_64 x86_64 x86_64 GNU/Linux
 ```
 
 ## ```sysctl -a```
@@ -98,16 +98,16 @@ fs.binfmt_misc.cli = flags:
 fs.binfmt_misc.cli = offset 0
 fs.binfmt_misc.cli = magic 4d5a
 fs.binfmt_misc.status = enabled
-fs.dentry-state = 240939	223184	45	0	2915	0
+fs.dentry-state = 231472	213741	45	0	2813	0
 fs.dir-notify-enable = 1
 fs.epoll.max_user_watches = 1581835
 fs.fanotify.max_queued_events = 16384
 fs.fanotify.max_user_groups = 128
 fs.fanotify.max_user_marks = 61453
 fs.file-max = 9223372036854775807
-fs.file-nr = 2304	0	9223372036854775807
-fs.inode-nr = 238034	968
-fs.inode-state = 238034	968	0	0	0	0	0
+fs.file-nr = 2208	0	9223372036854775807
+fs.inode-nr = 228674	922
+fs.inode-state = 228674	922	0	0	0	0	0
 fs.inotify.max_queued_events = 16384
 fs.inotify.max_user_instances = 128
 fs.inotify.max_user_watches = 57564
@@ -160,7 +160,7 @@ kernel.ftrace_dump_on_oops = 0
 kernel.ftrace_enabled = 1
 kernel.hardlockup_all_cpu_backtrace = 0
 kernel.hardlockup_panic = 0
-kernel.hostname = fv-az133-230
+kernel.hostname = fv-az133-563
 kernel.hotplug = 
 kernel.hung_task_all_cpu_backtrace = 0
 kernel.hung_task_check_count = 4194304
@@ -219,11 +219,11 @@ kernel.printk_ratelimit_burst = 10
 kernel.pty.max = 4096
 kernel.pty.nr = 0
 kernel.pty.reserve = 1024
-kernel.random.boot_id = a0cc292a-467a-4b9f-bcb9-3f3d2dbabae6
-kernel.random.entropy_avail = 2829
+kernel.random.boot_id = 54d192d7-f1ed-4a1e-9449-f216dd99478b
+kernel.random.entropy_avail = 2847
 kernel.random.poolsize = 4096
 kernel.random.urandom_min_reseed_secs = 60
-kernel.random.uuid = a3bc76bc-48c2-410f-8dc3-99f7f2f396cb
+kernel.random.uuid = f31a8832-93a1-4bdf-bcdd-73aceb638a88
 kernel.random.write_wakeup_threshold = 1024
 kernel.randomize_va_space = 2
 kernel.real-root-dev = 0
@@ -1038,7 +1038,7 @@ net.mptcp.enabled = 1
 net.netfilter.nf_conntrack_acct = 0
 net.netfilter.nf_conntrack_buckets = 65536
 net.netfilter.nf_conntrack_checksum = 1
-net.netfilter.nf_conntrack_count = 153
+net.netfilter.nf_conntrack_count = 160
 net.netfilter.nf_conntrack_dccp_loose = 1
 net.netfilter.nf_conntrack_dccp_timeout_closereq = 64
 net.netfilter.nf_conntrack_dccp_timeout_closing = 64
