@@ -16,13 +16,13 @@ runner
 
 ```
 Filesystem      Size  Used Avail Use% Mounted on
-/dev/root        84G   53G   31G  63% /
+/dev/root        84G   54G   31G  64% /
 ```
 
 ## ```uname -a```
 
 ```
-Linux fv-az105-550 5.13.0-1022-azure #26~20.04.1-Ubuntu SMP Thu Apr 7 19:42:45 UTC 2022 x86_64 x86_64 x86_64 GNU/Linux
+Linux fv-az177-286 5.13.0-1023-azure #27~20.04.1-Ubuntu SMP Mon Apr 25 22:39:07 UTC 2022 x86_64 x86_64 x86_64 GNU/Linux
 ```
 
 ## ```sysctl -a```
@@ -98,19 +98,19 @@ fs.binfmt_misc.cli = flags:
 fs.binfmt_misc.cli = offset 0
 fs.binfmt_misc.cli = magic 4d5a
 fs.binfmt_misc.status = enabled
-fs.dentry-state = 231818	214054	45	0	2869	0
+fs.dentry-state = 232817	214217	45	0	2838	0
 fs.dir-notify-enable = 1
-fs.epoll.max_user_watches = 1581835
+fs.epoll.max_user_watches = 1811611
 fs.fanotify.max_queued_events = 16384
 fs.fanotify.max_user_groups = 128
-fs.fanotify.max_user_marks = 61453
+fs.fanotify.max_user_marks = 70382
 fs.file-max = 9223372036854775807
-fs.file-nr = 2304	0	9223372036854775807
-fs.inode-nr = 228959	968
-fs.inode-state = 228959	968	0	0	0	0	0
+fs.file-nr = 2176	0	9223372036854775807
+fs.inode-nr = 229997	918
+fs.inode-state = 229997	918	0	0	0	0	0
 fs.inotify.max_queued_events = 16384
 fs.inotify.max_user_instances = 128
-fs.inotify.max_user_watches = 57564
+fs.inotify.max_user_watches = 65928
 fs.lease-break-time = 45
 fs.leases-enable = 1
 fs.mount-max = 100000
@@ -160,7 +160,7 @@ kernel.ftrace_dump_on_oops = 0
 kernel.ftrace_enabled = 1
 kernel.hardlockup_all_cpu_backtrace = 0
 kernel.hardlockup_panic = 0
-kernel.hostname = fv-az105-550
+kernel.hostname = fv-az177-286
 kernel.hotplug = 
 kernel.hung_task_all_cpu_backtrace = 0
 kernel.hung_task_check_count = 4194304
@@ -188,10 +188,10 @@ kernel.msgmnb = 16384
 kernel.msgmni = 32000
 kernel.ngroups_max = 65536
 kernel.nmi_watchdog = 0
-kernel.ns_last_pid = 1664
+kernel.ns_last_pid = 1720
 kernel.numa_balancing = 0
 kernel.oops_all_cpu_backtrace = 0
-kernel.osrelease = 5.13.0-1022-azure
+kernel.osrelease = 5.13.0-1023-azure
 kernel.ostype = Linux
 kernel.overflowgid = 65534
 kernel.overflowuid = 65534
@@ -219,11 +219,11 @@ kernel.printk_ratelimit_burst = 10
 kernel.pty.max = 4096
 kernel.pty.nr = 0
 kernel.pty.reserve = 1024
-kernel.random.boot_id = 236260af-2749-4d9b-a40b-95bd7ca68e26
-kernel.random.entropy_avail = 2821
+kernel.random.boot_id = f379f283-aa88-47d7-bc26-ef4ccc575eec
+kernel.random.entropy_avail = 3540
 kernel.random.poolsize = 4096
 kernel.random.urandom_min_reseed_secs = 60
-kernel.random.uuid = e53f84d4-3fb8-4279-a87c-957727e590a1
+kernel.random.uuid = ef2617a6-c21c-403b-a3c5-218f6abbe788
 kernel.random.write_wakeup_threshold = 1024
 kernel.randomize_va_space = 2
 kernel.real-root-dev = 0
@@ -257,7 +257,7 @@ kernel.stack_tracer_enabled = 0
 kernel.sysctl_writes_strict = 1
 kernel.sysrq = 176
 kernel.tainted = 0
-kernel.threads-max = 55515
+kernel.threads-max = 63579
 kernel.timer_migration = 1
 kernel.traceoff_on_warning = 0
 kernel.tracepoint_printk = 0
@@ -267,7 +267,7 @@ sysctl: permission denied on key 'kernel.unprivileged_userns_apparmor_policy'
 kernel.unprivileged_userns_clone = 1
 sysctl: permission denied on key 'kernel.usermodehelper.bset'
 sysctl: permission denied on key 'kernel.usermodehelper.inheritable'
-kernel.version = #26~20.04.1-Ubuntu SMP Thu Apr 7 19:42:45 UTC 2022
+kernel.version = #27~20.04.1-Ubuntu SMP Mon Apr 25 22:39:07 UTC 2022
 kernel.watchdog = 1
 kernel.watchdog_cpumask = 0-1
 kernel.watchdog_thresh = 10
@@ -633,7 +633,7 @@ net.ipv4.tcp_max_orphans = 32768
 net.ipv4.tcp_max_reordering = 300
 net.ipv4.tcp_max_syn_backlog = 512
 net.ipv4.tcp_max_tw_buckets = 32768
-net.ipv4.tcp_mem = 82083	109447	164166
+net.ipv4.tcp_mem = 94179	125575	188358
 net.ipv4.tcp_min_rtt_wlen = 300
 net.ipv4.tcp_min_snd_mss = 48
 net.ipv4.tcp_min_tso_segs = 2
@@ -673,7 +673,7 @@ net.ipv4.tcp_wmem = 4096	16384	4194304
 net.ipv4.tcp_workaround_signed_windows = 0
 net.ipv4.udp_early_demux = 1
 net.ipv4.udp_l3mdev_accept = 0
-net.ipv4.udp_mem = 164169	218894	328338
+net.ipv4.udp_mem = 188361	251150	376722
 net.ipv4.udp_rmem_min = 4096
 net.ipv4.udp_wmem_min = 4096
 net.ipv4.xfrm4_gc_thresh = 32768
@@ -1038,7 +1038,7 @@ net.mptcp.enabled = 1
 net.netfilter.nf_conntrack_acct = 0
 net.netfilter.nf_conntrack_buckets = 65536
 net.netfilter.nf_conntrack_checksum = 1
-net.netfilter.nf_conntrack_count = 151
+net.netfilter.nf_conntrack_count = 155
 net.netfilter.nf_conntrack_dccp_loose = 1
 net.netfilter.nf_conntrack_dccp_timeout_closereq = 64
 net.netfilter.nf_conntrack_dccp_timeout_closing = 64
@@ -1101,18 +1101,18 @@ net.netfilter.nf_log.9 = NONE
 net.netfilter.nf_log_all_netns = 0
 net.nf_conntrack_max = 262144
 net.unix.max_dgram_qlen = 512
-user.max_cgroup_namespaces = 27757
+user.max_cgroup_namespaces = 31789
 user.max_fanotify_groups = 128
-user.max_fanotify_marks = 61453
+user.max_fanotify_marks = 70382
 user.max_inotify_instances = 128
-user.max_inotify_watches = 57564
-user.max_ipc_namespaces = 27757
-user.max_mnt_namespaces = 27757
-user.max_net_namespaces = 27757
-user.max_pid_namespaces = 27757
-user.max_time_namespaces = 27757
-user.max_user_namespaces = 27757
-user.max_uts_namespaces = 27757
+user.max_inotify_watches = 65928
+user.max_ipc_namespaces = 31789
+user.max_mnt_namespaces = 31789
+user.max_net_namespaces = 31789
+user.max_pid_namespaces = 31789
+user.max_time_namespaces = 31789
+user.max_user_namespaces = 31789
+user.max_uts_namespaces = 31789
 vm.admin_reserve_kbytes = 8192
 vm.block_dump = 0
 vm.compact_unevictable_allowed = 1
@@ -1168,7 +1168,7 @@ vm.zone_reclaim_mode = 0
 ```
 #
 # Automatically generated file; DO NOT EDIT.
-# Linux/x86 5.13.0-1022-azure Kernel Configuration
+# Linux/x86 5.13.0-1023-azure Kernel Configuration
 #
 CONFIG_CC_VERSION_TEXT="gcc (Ubuntu 9.4.0-1ubuntu1~20.04.1) 9.4.0"
 CONFIG_CC_IS_GCC=y
@@ -1211,7 +1211,7 @@ CONFIG_HAVE_KERNEL_ZSTD=y
 CONFIG_KERNEL_ZSTD=y
 CONFIG_DEFAULT_INIT=""
 CONFIG_DEFAULT_HOSTNAME="(none)"
-CONFIG_VERSION_SIGNATURE="Ubuntu 5.13.0-1022.26~20.04.1-azure 5.13.19"
+CONFIG_VERSION_SIGNATURE="Ubuntu 5.13.0-1023.27~20.04.1-azure 5.13.19"
 CONFIG_SWAP=y
 CONFIG_SYSVIPC=y
 CONFIG_SYSVIPC_SYSCTL=y
@@ -5945,6 +5945,7 @@ CONFIG_DUMMY_CONSOLE=y
 CONFIG_DUMMY_CONSOLE_COLUMNS=80
 CONFIG_DUMMY_CONSOLE_ROWS=25
 CONFIG_FRAMEBUFFER_CONSOLE=y
+# CONFIG_FRAMEBUFFER_CONSOLE_LEGACY_ACCELERATION is not set
 CONFIG_FRAMEBUFFER_CONSOLE_DETECT_PRIMARY=y
 CONFIG_FRAMEBUFFER_CONSOLE_ROTATION=y
 # CONFIG_FRAMEBUFFER_CONSOLE_DEFERRED_TAKEOVER is not set
