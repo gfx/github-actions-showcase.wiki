@@ -22,7 +22,7 @@ Filesystem      Size  Used Avail Use% Mounted on
 ## ```uname -a```
 
 ```
-Linux fv-az456-830 5.13.0-1025-azure #29~20.04.1-Ubuntu SMP Thu May 19 14:50:45 UTC 2022 x86_64 x86_64 x86_64 GNU/Linux
+Linux fv-az296-313 5.13.0-1023-azure #27~20.04.1-Ubuntu SMP Mon Apr 25 22:39:07 UTC 2022 x86_64 x86_64 x86_64 GNU/Linux
 ```
 
 ## ```sysctl -a```
@@ -98,7 +98,7 @@ fs.binfmt_misc.cli = flags:
 fs.binfmt_misc.cli = offset 0
 fs.binfmt_misc.cli = magic 4d5a
 fs.binfmt_misc.status = enabled
-fs.dentry-state = 232104	214367	45	0	2870	0
+fs.dentry-state = 241159	223447	45	0	2856	0
 fs.dir-notify-enable = 1
 fs.epoll.max_user_watches = 1581835
 fs.fanotify.max_queued_events = 16384
@@ -106,8 +106,8 @@ fs.fanotify.max_user_groups = 128
 fs.fanotify.max_user_marks = 61453
 fs.file-max = 9223372036854775807
 fs.file-nr = 2208	0	9223372036854775807
-fs.inode-nr = 229252	922
-fs.inode-state = 229252	922	0	0	0	0	0
+fs.inode-nr = 238320	968
+fs.inode-state = 238320	968	0	0	0	0	0
 fs.inotify.max_queued_events = 16384
 fs.inotify.max_user_instances = 128
 fs.inotify.max_user_watches = 57564
@@ -148,8 +148,8 @@ kernel.bootloader_version = 2
 kernel.bpf_stats_enabled = 0
 sysctl: permission denied on key 'kernel.cad_pid'
 kernel.cap_last_cap = 40
-kernel.core_pattern = |/usr/share/apport/apport -p%p -s%s -c%c -d%d -P%P -u%u -g%g -- %E
-kernel.core_pipe_limit = 10
+kernel.core_pattern = |/usr/share/apport/apport %p %s %c %d %P %E
+kernel.core_pipe_limit = 0
 kernel.core_uses_pid = 0
 kernel.ctrl-alt-del = 0
 kernel.dmesg_restrict = 1
@@ -160,7 +160,7 @@ kernel.ftrace_dump_on_oops = 0
 kernel.ftrace_enabled = 1
 kernel.hardlockup_all_cpu_backtrace = 0
 kernel.hardlockup_panic = 0
-kernel.hostname = fv-az456-830
+kernel.hostname = fv-az296-313
 kernel.hotplug = 
 kernel.hung_task_all_cpu_backtrace = 0
 kernel.hung_task_check_count = 4194304
@@ -188,10 +188,10 @@ kernel.msgmnb = 16384
 kernel.msgmni = 32000
 kernel.ngroups_max = 65536
 kernel.nmi_watchdog = 0
-kernel.ns_last_pid = 1671
+kernel.ns_last_pid = 1745
 kernel.numa_balancing = 0
 kernel.oops_all_cpu_backtrace = 0
-kernel.osrelease = 5.13.0-1025-azure
+kernel.osrelease = 5.13.0-1023-azure
 kernel.ostype = Linux
 kernel.overflowgid = 65534
 kernel.overflowuid = 65534
@@ -219,11 +219,11 @@ kernel.printk_ratelimit_burst = 10
 kernel.pty.max = 4096
 kernel.pty.nr = 0
 kernel.pty.reserve = 1024
-kernel.random.boot_id = bcbcd662-9a0d-4b8d-9b77-639982716e66
-kernel.random.entropy_avail = 2879
+kernel.random.boot_id = 75e75de9-021b-4284-bc3b-76fcb3df93b4
+kernel.random.entropy_avail = 2972
 kernel.random.poolsize = 4096
 kernel.random.urandom_min_reseed_secs = 60
-kernel.random.uuid = 87c4d449-7d70-4cd2-a4a9-dabd0a2a52cb
+kernel.random.uuid = 8a10dc41-4738-44b8-b1c3-ccbc0d100b6e
 kernel.random.write_wakeup_threshold = 1024
 kernel.randomize_va_space = 2
 kernel.real-root-dev = 0
@@ -267,7 +267,7 @@ sysctl: permission denied on key 'kernel.unprivileged_userns_apparmor_policy'
 kernel.unprivileged_userns_clone = 1
 sysctl: permission denied on key 'kernel.usermodehelper.bset'
 sysctl: permission denied on key 'kernel.usermodehelper.inheritable'
-kernel.version = #29~20.04.1-Ubuntu SMP Thu May 19 14:50:45 UTC 2022
+kernel.version = #27~20.04.1-Ubuntu SMP Mon Apr 25 22:39:07 UTC 2022
 kernel.watchdog = 1
 kernel.watchdog_cpumask = 0-1
 kernel.watchdog_thresh = 10
@@ -1038,7 +1038,7 @@ net.mptcp.enabled = 1
 net.netfilter.nf_conntrack_acct = 0
 net.netfilter.nf_conntrack_buckets = 65536
 net.netfilter.nf_conntrack_checksum = 1
-net.netfilter.nf_conntrack_count = 194
+net.netfilter.nf_conntrack_count = 156
 net.netfilter.nf_conntrack_dccp_loose = 1
 net.netfilter.nf_conntrack_dccp_timeout_closereq = 64
 net.netfilter.nf_conntrack_dccp_timeout_closing = 64
@@ -1168,7 +1168,7 @@ vm.zone_reclaim_mode = 0
 ```
 #
 # Automatically generated file; DO NOT EDIT.
-# Linux/x86 5.13.0-1025-azure Kernel Configuration
+# Linux/x86 5.13.0-1023-azure Kernel Configuration
 #
 CONFIG_CC_VERSION_TEXT="gcc (Ubuntu 9.4.0-1ubuntu1~20.04.1) 9.4.0"
 CONFIG_CC_IS_GCC=y
@@ -1211,7 +1211,7 @@ CONFIG_HAVE_KERNEL_ZSTD=y
 CONFIG_KERNEL_ZSTD=y
 CONFIG_DEFAULT_INIT=""
 CONFIG_DEFAULT_HOSTNAME="(none)"
-CONFIG_VERSION_SIGNATURE="Ubuntu 5.13.0-1025.29~20.04.1-azure 5.13.19"
+CONFIG_VERSION_SIGNATURE="Ubuntu 5.13.0-1023.27~20.04.1-azure 5.13.19"
 CONFIG_SWAP=y
 CONFIG_SYSVIPC=y
 CONFIG_SYSVIPC_SYSCTL=y
