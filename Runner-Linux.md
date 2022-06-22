@@ -16,13 +16,13 @@ runner
 
 ```
 Filesystem      Size  Used Avail Use% Mounted on
-/dev/root        84G   53G   31G  64% /
+/dev/root        84G   53G   31G  63% /
 ```
 
 ## ```uname -a```
 
 ```
-Linux fv-az284-754 5.13.0-1029-azure #34~20.04.1-Ubuntu SMP Thu Jun 9 12:37:07 UTC 2022 x86_64 x86_64 x86_64 GNU/Linux
+Linux fv-az426-518 5.13.0-1031-azure #37~20.04.1-Ubuntu SMP Mon Jun 13 22:51:01 UTC 2022 x86_64 x86_64 x86_64 GNU/Linux
 ```
 
 ## ```sysctl -a```
@@ -98,7 +98,7 @@ fs.binfmt_misc.cli = flags:
 fs.binfmt_misc.cli = offset 0
 fs.binfmt_misc.cli = magic 4d5a
 fs.binfmt_misc.status = enabled
-fs.dentry-state = 241504	223763	45	0	2838	0
+fs.dentry-state = 232320	214576	45	0	2856	0
 fs.dir-notify-enable = 1
 fs.epoll.max_user_watches = 1581835
 fs.fanotify.max_queued_events = 16384
@@ -106,8 +106,8 @@ fs.fanotify.max_user_groups = 128
 fs.fanotify.max_user_marks = 61453
 fs.file-max = 9223372036854775807
 fs.file-nr = 2208	0	9223372036854775807
-fs.inode-nr = 238684	1001
-fs.inode-state = 238684	1001	0	0	0	0	0
+fs.inode-nr = 229504	966
+fs.inode-state = 229504	966	0	0	0	0	0
 fs.inotify.max_queued_events = 16384
 fs.inotify.max_user_instances = 128
 fs.inotify.max_user_watches = 57564
@@ -160,7 +160,7 @@ kernel.ftrace_dump_on_oops = 0
 kernel.ftrace_enabled = 1
 kernel.hardlockup_all_cpu_backtrace = 0
 kernel.hardlockup_panic = 0
-kernel.hostname = fv-az284-754
+kernel.hostname = fv-az426-518
 kernel.hotplug = 
 kernel.hung_task_all_cpu_backtrace = 0
 kernel.hung_task_check_count = 4194304
@@ -188,10 +188,10 @@ kernel.msgmnb = 16384
 kernel.msgmni = 32000
 kernel.ngroups_max = 65536
 kernel.nmi_watchdog = 0
-kernel.ns_last_pid = 1712
+kernel.ns_last_pid = 1697
 kernel.numa_balancing = 0
 kernel.oops_all_cpu_backtrace = 0
-kernel.osrelease = 5.13.0-1029-azure
+kernel.osrelease = 5.13.0-1031-azure
 kernel.ostype = Linux
 kernel.overflowgid = 65534
 kernel.overflowuid = 65534
@@ -219,11 +219,11 @@ kernel.printk_ratelimit_burst = 10
 kernel.pty.max = 4096
 kernel.pty.nr = 0
 kernel.pty.reserve = 1024
-kernel.random.boot_id = 9e3e8a9e-bc28-4984-ada8-31721ee54767
-kernel.random.entropy_avail = 2973
+kernel.random.boot_id = 98deaa18-f6d3-426f-af21-db4fd292ebb7
+kernel.random.entropy_avail = 2935
 kernel.random.poolsize = 4096
 kernel.random.urandom_min_reseed_secs = 60
-kernel.random.uuid = dc3a42bd-2015-4cba-965b-e4f91149f66c
+kernel.random.uuid = a38966d0-2cec-4e39-af06-4832b067d8db
 kernel.random.write_wakeup_threshold = 1024
 kernel.randomize_va_space = 2
 kernel.real-root-dev = 0
@@ -267,7 +267,7 @@ sysctl: permission denied on key 'kernel.unprivileged_userns_apparmor_policy'
 kernel.unprivileged_userns_clone = 1
 sysctl: permission denied on key 'kernel.usermodehelper.bset'
 sysctl: permission denied on key 'kernel.usermodehelper.inheritable'
-kernel.version = #34~20.04.1-Ubuntu SMP Thu Jun 9 12:37:07 UTC 2022
+kernel.version = #37~20.04.1-Ubuntu SMP Mon Jun 13 22:51:01 UTC 2022
 kernel.watchdog = 1
 kernel.watchdog_cpumask = 0-1
 kernel.watchdog_thresh = 10
@@ -1038,7 +1038,7 @@ net.mptcp.enabled = 1
 net.netfilter.nf_conntrack_acct = 0
 net.netfilter.nf_conntrack_buckets = 65536
 net.netfilter.nf_conntrack_checksum = 1
-net.netfilter.nf_conntrack_count = 199
+net.netfilter.nf_conntrack_count = 229
 net.netfilter.nf_conntrack_dccp_loose = 1
 net.netfilter.nf_conntrack_dccp_timeout_closereq = 64
 net.netfilter.nf_conntrack_dccp_timeout_closing = 64
@@ -1168,7 +1168,7 @@ vm.zone_reclaim_mode = 0
 ```
 #
 # Automatically generated file; DO NOT EDIT.
-# Linux/x86 5.13.0-1029-azure Kernel Configuration
+# Linux/x86 5.13.0-1031-azure Kernel Configuration
 #
 CONFIG_CC_VERSION_TEXT="gcc (Ubuntu 9.4.0-1ubuntu1~20.04.1) 9.4.0"
 CONFIG_CC_IS_GCC=y
@@ -1211,7 +1211,7 @@ CONFIG_HAVE_KERNEL_ZSTD=y
 CONFIG_KERNEL_ZSTD=y
 CONFIG_DEFAULT_INIT=""
 CONFIG_DEFAULT_HOSTNAME="(none)"
-CONFIG_VERSION_SIGNATURE="Ubuntu 5.13.0-1029.34~20.04.1-azure 5.13.19"
+CONFIG_VERSION_SIGNATURE="Ubuntu 5.13.0-1031.37~20.04.1-azure 5.13.19"
 CONFIG_SWAP=y
 CONFIG_SYSVIPC=y
 CONFIG_SYSVIPC_SYSCTL=y
